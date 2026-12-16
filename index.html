@@ -1,0 +1,808 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Kopi Link (KopLing) Portfolio — Sandya Yudha</title>
+  <meta name="description" content="Portofolio Studi Kasus UI/UX Design Thinking Kopi Link oleh Sandya Yudha (254311057 · TRPL 3B) Politeknik Negeri Madiun." />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet" />
+  <link rel="icon" type="image/png" href="assets/kopling-logo.png" />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+
+  <!-- STICKY FLOATING PILL NAVBAR (koplink.vercel.app style) -->
+  <header class="site-header">
+    <nav class="nav-bar" aria-label="Navigasi Utama">
+      <a href="#top" class="nav-brand-pill">
+        <img src="assets/kopling-logo.png" alt="KopLing — Kopi Keliling" />
+        <span>Kopi Link</span>
+      </a>
+
+      <ul class="nav-center-pill">
+        <li><a href="#profil">Profil</a></li>
+        <li><a href="#empathize">Empathize</a></li>
+        <li><a href="#define">Define</a></li>
+        <li><a href="#ideate">Ideate</a></li>
+        <li><a href="#prototype">Prototype</a></li>
+        <li><a href="#test">Test</a></li>
+      </ul>
+
+      <div class="nav-right">
+        <a href="#prototype" class="auren-pill-btn">Coba Prototype</a>
+        <button type="button" class="mobile-menu-btn" id="mobile-menu-btn" aria-label="Buka menu" aria-expanded="false">☰</button>
+      </div>
+    </nav>
+
+    <div class="mobile-drawer" id="mobile-drawer">
+      <a href="#profil">Profil Proyek</a>
+      <a href="#empathize">1. Empathize</a>
+      <a href="#define">2. Define</a>
+      <a href="#ideate">3. Ideate</a>
+      <a href="#prototype">4. Prototype</a>
+      <a href="#test">5. Test</a>
+      <a href="#refleksi">6. Refleksi</a>
+    </div>
+  </header>
+
+  <main class="page-shell">
+
+    <!-- HERO SECTION CANVAS -->
+    <section id="top" class="section-canvas hero-canvas">
+      <div class="inner reveal">
+        <div style="margin-bottom: 14px;">
+          <span class="pill-tag">UAS Perancangan UI/UX · Politeknik Negeri Madiun · Sandya Yudha (254311057)</span>
+        </div>
+
+        <div>
+          <span class="hero-logo-badge">
+            <img src="assets/kopling-logo.png" alt="KopLing — Kopi Keliling" />
+          </span>
+        </div>
+
+        <h1 class="hero-h1">
+          Kopi favorit, selalu dekat.
+          <span class="line-muted">Langsung dari baristanya.</span>
+        </h1>
+
+        <p class="hero-sub">
+          Studi kasus Design Thinking aplikasi pencari kopi keliling (<strong>KopLing</strong>) untuk Kota Madiun — menghubungkan <strong>Pembeli</strong> dengan penjual terdekat secara langsung dan memudahkan <strong>Penjual</strong> mengelola status, titik mangkal, menu, jadwal, serta komunitas.
+        </p>
+
+        <div class="hero-actions">
+          <a href="#prototype" class="btn-brown">Coba Prototype</a>
+          <a href="https://www.figma.com/design/2MlW6agivki54PGkBCuqyu/PROTOTYPE?node-id=0-1" target="_blank" rel="noopener noreferrer" class="btn-white">Kunjungi Projek ↗</a>
+        </div>
+
+        <!-- Signature Auren Gradient-Border Interactive Search/Jump Bar -->
+        <div class="hero-prompt-wrap">
+          <div class="auren-gradient-border">
+            <div class="auren-gradient-inner hero-prompt-inner">
+              <div class="hero-prompt-top">
+                <span style="color: var(--caramel); font-weight: 800;">✦</span>
+                <input id="hero-prompt-input" class="hero-prompt-input" type="text" placeholder="Telusuri studi kasus Kopi Link (contoh: Crazy 8's, UI Kit, Prototype, Test)..." />
+              </div>
+              <div class="hero-prompt-bottom">
+                <div class="prompt-chips">
+                  <button type="button" class="prompt-chip" data-jump="#empathize">Riset Madiun</button>
+                  <button type="button" class="prompt-chip" data-jump="#define">HMW &amp; CJM</button>
+                  <button type="button" class="prompt-chip" data-jump="#ideate">Crazy 8's &amp; IA</button>
+                  <button type="button" class="prompt-chip" data-jump="#prototype">48 Frame Proto</button>
+                  <button type="button" class="prompt-chip" data-jump="#test">Test &amp; Iterasi</button>
+                </div>
+                <button type="button" class="prompt-go" id="hero-prompt-go" aria-label="Loncat ke bagian">→</button>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <!-- 4 Mockup Layar Utama -->
+        <div class="hero-phones">
+          <button type="button" class="phone-shot" data-lightbox="assets/hero-1-beranda.svg" data-caption="06-beranda-pembeli · Peta & daftar penjual kopi keliling terdekat di Kota Madiun.">
+            <img src="assets/hero-1-beranda.svg" alt="06 Beranda Pembeli Kopi Link" />
+          </button>
+          <button type="button" class="phone-shot" data-lightbox="assets/hero-2-detail.svg" data-caption="09-detail-penjual · Profil More Coffee, catatan penjual, rute, check-in, & menu.">
+            <img src="assets/hero-2-detail.svg" alt="09 Detail Penjual Kopi Link" />
+          </button>
+          <button type="button" class="phone-shot" data-lightbox="assets/hero-3-penjual.svg" data-caption="30-dashboard-penjual · Toggle Buka/Tutup/Pindah, lokasi mangkal & jumlah check-in.">
+            <img src="assets/hero-3-penjual.svg" alt="30 Dashboard Penjual Kopi Link" />
+          </button>
+          <button type="button" class="phone-shot" data-lightbox="assets/hero-4-komunitas.svg" data-caption="37-komunitas · Kabar mangkal harian & titik mangkal populer Kota Madiun.">
+            <img src="assets/hero-4-komunitas.svg" alt="37 Komunitas Penjual Kopi Link" />
+          </button>
+        </div>
+      </div>
+
+      <!-- Bottom Espresso Metrics Band -->
+      <div class="hero-metrics-band">
+        <div class="metrics-6">
+          <div class="metric-item"><strong>48 Frame</strong><span>High-Fidelity Mobile</span></div>
+          <div class="metric-item"><strong>Dual-Role</strong><span>Pembeli &amp; Penjual</span></div>
+          <div class="metric-item"><strong>UI Kit V2</strong><span>Kopi Link Design System</span></div>
+          <div class="metric-item"><strong>6 Modul</strong><span>Alur Terintegrasi</span></div>
+          <div class="metric-item"><strong>Kota Madiun</strong><span>Riset Kopi Keliling</span></div>
+          <div class="metric-item"><strong>TRPL 3B · PNM</strong><span>UAS Portofolio UI/UX</span></div>
+        </div>
+      </div>
+    </section>
+
+    <!-- PROFIL PROYEK (BENTO 3-COLUMN) -->
+    <section id="profil" class="section-canvas">
+      <div class="inner">
+        <div class="reveal">
+          <span class="eyebrow">Profil Proyek &amp; Kenapa Kopi Link?</span>
+          <h2 class="sec-h2">Menghubungkan penikmat &amp; pedagang kopi keliling.</h2>
+          <p class="sec-sub">
+            <strong>Kopi Link (KopLing)</strong> merancang solusi dua arah agar pembeli tidak lagi menebak lokasi gerobak kopi favorit, sementara penjual keliling dapat memperbarui status buka/pindah, menu, jadwal, dan catatan harian secara praktis.
+          </p>
+        </div>
+
+        <div class="bento-12 reveal">
+          <!-- Col 1: Stacked Academic Info -->
+          <div class="span-4" style="display: flex; flex-direction: column; gap: 18px;">
+            <div class="auren-card" style="flex: 1;">
+              <span class="pill-tag">Praktikum UI/UX · TRPL 3B</span>
+              <h3 style="font-size: 26px; font-weight: 800; color: var(--brown-900); margin: 14px 0 8px;">5 Fase Design Thinking</h3>
+              <p style="font-size: 13.5px; color: var(--muted); margin-bottom: 14px;">
+                Fokus pada dua pengguna sasaran: <strong>Pembeli Kopi Keliling</strong> dan <strong>Penjual Gerobak Kopi</strong> di Kota Madiun.
+              </p>
+              <div class="inset-box"><strong>Tools:</strong> Figma · 48 Frame Interaktif + UI Kit V2</div>
+            </div>
+            <div class="auren-card">
+              <div style="display: flex; align-items: center; justify-content: space-between; margin-bottom: 8px;">
+                <span class="eyebrow" style="margin: 0;">Dosen Pengampu</span>
+                <span class="pill-tag green">UAS</span>
+              </div>
+              <strong style="font-size: 16px; color: var(--brown-900);">Rahmania Kumalasari, S.Kom., M.Kom.</strong>
+              <p style="font-size: 13px; color: var(--muted); margin-top: 4px;">Jurusan Teknik · Politeknik Negeri Madiun</p>
+            </div>
+          </div>
+
+          <!-- Col 2: Dark Espresso Quote Highlight -->
+          <div class="span-4 dark-quote-card">
+            <div>
+              <span class="pill-tag caramel">Masalah Awal</span>
+              <blockquote style="margin-top: 16px;">
+                “Pembeli sering datang ke titik mangkal biasa namun gerobak kopi sudah tutup atau berpindah tanpa kabar, sementara penjual kesulitan menjangkau pelanggan baru.”
+              </blockquote>
+            </div>
+            <div style="border-top: 1px solid rgba(255,255,255,0.14); padding-top: 16px;">
+              <span class="eyebrow" style="color: var(--caramel); margin-bottom: 6px;">Tujuan Perancangan</span>
+              <p style="font-size: 13.5px; color: #E8D5C4; margin-bottom: 10px;">
+                Menyediakan peta penjual langsung, filter rasa, rute check-in tervalidasi, serta dasbor kendali satu sentuhan bagi penjual.
+              </p>
+              <strong style="font-size: 15px; color: #FDE2C5;">Dekat, Langsung, Terhubung.</strong>
+            </div>
+          </div>
+
+          <!-- Col 3: Creator Identity -->
+          <div class="span-4 auren-card">
+            <div style="display: flex; align-items: center; justify-content: space-between;">
+              <span class="eyebrow" style="margin: 0;">Identitas Pembuat</span>
+              <span class="pill-tag dark">Individu</span>
+            </div>
+            <div class="creator-mini-head">
+              <div class="creator-thumb">
+                <img src="assets/creator-photo.jpg" alt="Sandya Yudha" />
+              </div>
+              <div>
+                <strong style="font-size: 18px; color: var(--brown-900); display: block;">Sandya Yudha</strong>
+                <span style="font-size: 13px; color: var(--muted);">NIM 254311057 · TRPL 3B</span>
+              </div>
+            </div>
+            <div class="inset-box" style="margin-bottom: 14px;">
+              <strong>Peran Individu:</strong> Perancangan UI Kit V2 (<em>kopi-link-design</em>), 48 layar High-Fidelity Prototype dua peran, &amp; penyusunan studi kasus portofolio.
+            </div>
+            <div style="display: flex; flex-wrap: wrap; gap: 8px;">
+              <a href="https://www.figma.com/design/2MlW6agivki54PGkBCuqyu/PROTOTYPE?node-id=0-1" target="_blank" rel="noopener noreferrer" class="pill-tag">Figma Prototype ↗</a>
+              <a href="https://www.figma.com/design/5nM1dwyl2oBD2vjgsE1G60/Koplink?node-id=0-1" target="_blank" rel="noopener noreferrer" class="pill-tag">Figma Kelompok ↗</a>
+            </div>
+          </div>
+
+          <!-- Row 2: Kolaborasi Kelompok (5 Anggota) -->
+          <div class="span-12 auren-card" style="grid-column: span 12;">
+            <div style="display: flex; align-items: center; justify-content: space-between; flex-wrap: wrap; gap: 10px;">
+              <div>
+                <span class="eyebrow" style="margin-bottom: 4px;">Kolaborasi Kelompok Kopi Link</span>
+                <h3 style="font-size: 20px; font-weight: 800; color: var(--brown-900);">Tim Perancangan · Kelas TRPL 3B</h3>
+              </div>
+              <span class="pill-tag green">Empathize · Define · Ideate · Test</span>
+            </div>
+            <div class="team-mini-grid" style="grid-template-columns: repeat(auto-fit, minmax(210px, 1fr));">
+              <div class="team-mini"><div class="team-dot alt4">SY</div><div><strong>Sandya Yudha</strong><span>254311057</span></div></div>
+              <div class="team-mini"><div class="team-dot">FI</div><div><strong>Firdaus Ilham F</strong><span>254311047</span></div></div>
+              <div class="team-mini"><div class="team-dot alt1">MN</div><div><strong>Muhammad Nur Wahid</strong><span>254311050</span></div></div>
+              <div class="team-mini"><div class="team-dot alt2">MR</div><div><strong>Muhammad Rizqi Naufal L</strong><span>254311052</span></div></div>
+              <div class="team-mini"><div class="team-dot alt3">GZ</div><div><strong>Gevarrel Zeva Aziel D</strong><span>254311055</span></div></div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 1. EMPATHIZE -->
+    <section id="empathize" class="section-canvas">
+      <div class="inner">
+        <div class="center-head reveal">
+          <span class="eyebrow">1. Empathize — Memahami Pengguna</span>
+          <h2 class="sec-h2">Riset Lapangan Kopi Keliling Kota Madiun</h2>
+          <p class="sec-sub">
+            Wawancara dan observasi langsung terhadap pembeli serta pedagang kopi keliling di titik-titik ramai Kota Madiun (Depan Gacoan, Alun-alun Madiun, Stasiun Madiun, dan Pasar Sleko).
+          </p>
+        </div>
+
+        <div class="auren-card no-pad reveal">
+          <div style="padding: 16px 22px; display: flex; align-items: center; justify-content: space-between; flex-wrap: wrap; gap: 10px; border-bottom: 1px solid var(--border);">
+            <strong style="font-size: 15px; color: var(--brown-900);">Papan Riset Kelompok Kopi Link (Live Figma)</strong>
+            <a href="https://www.figma.com/design/5nM1dwyl2oBD2vjgsE1G60/Koplink?node-id=0-1" target="_blank" rel="noopener noreferrer" class="pill-tag">Buka Board di Figma ↗</a>
+          </div>
+          <iframe
+            class="embed-frame"
+            style="height: 480px; background: var(--cream-200);"
+            loading="lazy"
+            title="Papan Riset Kelompok Kopi Link"
+            src="https://embed.figma.com/design/5nM1dwyl2oBD2vjgsE1G60/Koplink?node-id=0-1&embed-host=share"
+            allowfullscreen
+          ></iframe>
+        </div>
+
+        <!-- Dark Glass Insight Panel (matching koplink.vercel.app) -->
+        <div class="espresso-glass-panel reveal">
+          <div style="display: flex; align-items: center; justify-content: space-between; flex-wrap: wrap; gap: 10px;">
+            <div>
+              <span class="eyebrow" style="color: var(--caramel); margin-bottom: 4px;">Temuan Kunci dari Lapangan</span>
+              <h3 style="font-size: 22px; font-weight: 800; color: #FFFFFF;">3 Hambatan Utama Pembeli &amp; Penjual</h3>
+            </div>
+            <span class="pill-tag caramel">Dasar Sintesis Define</span>
+          </div>
+          <div class="glass-insight-grid">
+            <div class="glass-insight">
+              <span class="pill-tag caramel">Insight 01</span>
+              <strong>Lokasi &amp; Status Tidak Pasti</strong>
+              <p>Pembeli sering kecewa karena gerobak kopi langganan sudah tutup atau berpindah titik mangkal tanpa pemberitahuan langsung.</p>
+            </div>
+            <div class="glass-insight">
+              <span class="pill-tag caramel">Insight 02</span>
+              <strong>Informasi Menu &amp; Rasa Minim</strong>
+              <p>Calon pembeli baru ragu mencoba karena tidak mengetahui varian rasa (manis, pahit, creamy, segar), harga, dan ulasan sebelumnya.</p>
+            </div>
+            <div class="glass-insight">
+              <span class="pill-tag caramel">Insight 03</span>
+              <strong>Kendala Komunikasi Lapangan</strong>
+              <p>Penjual butuh cara cepat mengabari lokasi aktif, jadwal mingguan, catatan kembalian, serta berbagi info dengan komunitas.</p>
+            </div>
+          </div>
+        </div>
+
+        <!-- 2 Dual-Role Persona Cards (Goals vs Challenges split) -->
+        <div class="grid-2 reveal" style="margin-top: 20px;">
+          <article class="auren-card">
+            <div style="display: flex; align-items: center; justify-content: space-between; gap: 8px; margin-bottom: 10px;">
+              <span class="pill-tag">PERAN PEMBELI · MAHASISWA / PEKERJA</span>
+              <span class="pill-tag green">Area Kota Madiun</span>
+            </div>
+            <h3 style="font-size: 20px; font-weight: 800; color: var(--brown-900); margin-bottom: 6px;">Penikmat Kopi Keliling Harian</h3>
+            <p style="font-size: 13.5px; color: var(--muted);">Ingin membeli kopi enak dan terjangkau (Rp 8.000–Rp 12.000) di sela aktivitas tanpa harus berkeliling mencari gerobak.</p>
+            <div class="persona-split">
+              <div class="goal-box">
+                <strong>Goals</strong>
+                Menemukan penjual terdekat yang sedang Buka, melihat menu favorit &amp; ulasan, lalu langsung mengikuti rute.
+              </div>
+              <div class="challenge-box">
+                <strong>Challenges</strong>
+                Gerobak sering pindah titik, tidak tahu jam buka pasti, dan bingung memilih varian rasa.
+              </div>
+            </div>
+          </article>
+
+          <article class="auren-card">
+            <div style="display: flex; align-items: center; justify-content: space-between; gap: 8px; margin-bottom: 10px;">
+              <span class="pill-tag">PERAN PENJUAL · GEROBak KOPI</span>
+              <span class="pill-tag green">More / Aruna / Teman Coffee</span>
+            </div>
+            <h3 style="font-size: 20px; font-weight: 800; color: var(--brown-900); margin-bottom: 6px;">Pedagang Kopi Keliling Aktif</h3>
+            <p style="font-size: 13.5px; color: var(--muted);">Berpindah antar lokasi ramai (Depan Gacoan, Alun-alun, Stasiun, Pasar Sleko) dan mengandalkan pelanggan tetap.</p>
+            <div class="persona-split">
+              <div class="goal-box">
+                <strong>Goals</strong>
+                Mengubah status Buka/Pindah sekali ketuk, memperbarui menu/jadwal, dan terhubung lewat komunitas penjual.
+              </div>
+              <div class="challenge-box">
+                <strong>Challenges</strong>
+                Sulit mengabari pelanggan saat pindah tempat atau saat tidak tersedia uang kembalian pecahan besar.
+              </div>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- 2. DEFINE -->
+    <section id="define" class="section-canvas">
+      <div class="inner">
+        <div class="center-head reveal">
+          <span class="eyebrow">2. Define — Merumuskan Masalah</span>
+          <h2 class="sec-h2">Rumusan Masalah, HMW &amp; Customer Journey</h2>
+          <p class="sec-sub">Menyintesis hasil riset lapangan menjadi fokus perancangan fitur inti Kopi Link.</p>
+        </div>
+
+        <div class="bento-12 reveal">
+          <div class="span-5 auren-card" style="display: flex; flex-direction: column; justify-content: space-between; gap: 16px;">
+            <div>
+              <span class="eyebrow">Problem Statement</span>
+              <h3 style="font-size: 22px; font-weight: 800; color: var(--brown-900); margin-bottom: 12px;">Rumusan Masalah Inti Kopi Link</h3>
+              <div class="inset-box" style="font-size: 14.5px; font-weight: 600; color: var(--brown-900); line-height: 1.65;">
+                “Pembeli kopi keliling membutuhkan informasi lokasi mangkal, status buka/tutup, daftar menu, dan ulasan secara langsung agar tidak membuang waktu mencari; sedangkan penjual membutuhkan alat praktis untuk memperbarui status, lokasi, jadwal, dan catatan harian guna menjangkau lebih banyak pelanggan.”
+              </div>
+            </div>
+            <a href="https://www.figma.com/design/5nM1dwyl2oBD2vjgsE1G60/Koplink?node-id=0-1" target="_blank" rel="noopener noreferrer" class="btn-white" style="align-self: flex-start;">Lihat Board Define di Figma ↗</a>
+          </div>
+
+          <div class="span-7 auren-card">
+            <span class="eyebrow">How Might We (HMW 1–4)</span>
+            <h3 style="font-size: 20px; font-weight: 800; color: var(--brown-900);">Pertanyaan Pemicu Solusi</h3>
+            <div class="hmw-list">
+              <div class="hmw-row"><div class="hmw-num">01</div><div><strong>Bagaimana membantu pembeli menemukan penjual kopi terdekat yang benar-benar sedang buka?</strong><span>Solusi: Peta Penjual Live, jarak akurat, dan badge status Buka/Tutup/Pindah.</span></div></div>
+              <div class="hmw-row"><div class="hmw-num">02</div><div><strong>Bagaimana memudahkan pembeli memilih kopi sesuai selera rasa dan ulasan?</strong><span>Solusi: Filter rasa (manis, pahit, creamy, segar), peringkat #1, dan halaman ulasan.</span></div></div>
+              <div class="hmw-row"><div class="hmw-num">03</div><div><strong>Bagaimana membantu penjual memperbarui titik mangkal, jadwal, dan menu dengan cepat?</strong><span>Solusi: Dasbor satu layar dengan toggle status, preset titik mangkal Madiun, &amp; kelola menu.</span></div></div>
+              <div class="hmw-row"><div class="hmw-num">04</div><div><strong>Bagaimana menjaga keakuratan lokasi &amp; mencegah miskomunikasi di lapangan?</strong><span>Solusi: Alur Rute &amp; Check-in terkonfirmasi, kotak Catatan Penjual, dan feed Komunitas.</span></div></div>
+            </div>
+          </div>
+        </div>
+
+        <!-- Artefak 2.1 CJM (Clean, no emojis) -->
+        <div class="auren-card no-pad reveal" style="margin-top: 20px;">
+          <div style="padding: 18px 24px 12px;">
+            <span class="eyebrow" style="margin-bottom: 2px;">Artefak 2.1 — Customer Journey Map</span>
+            <h3 style="font-size: 18px; font-weight: 800; color: var(--brown-900);">Perjalanan Mencari Kopi Keliling Sebelum Kopi Link</h3>
+          </div>
+          <div class="table-scroll">
+            <table class="clean-table">
+              <thead>
+                <tr>
+                  <th>Tahapan</th>
+                  <th>1. Ingin Beli Kopi</th>
+                  <th>2. Cari Titik Mangkal</th>
+                  <th>3. Pilih Menu &amp; Harga</th>
+                  <th>4. Tiba di Lokasi</th>
+                  <th>5. Kunjungan Ulang</th>
+                </tr>
+              </thead>
+              <tbody>
+                <tr>
+                  <td><strong>Aktivitas</strong></td>
+                  <td>Mengingat titik gerobak langganan</td>
+                  <td>Berkeliling area Madiun secara manual</td>
+                  <td>Bertanya menu &amp; harga satu per satu</td>
+                  <td>Membayar &amp; mencocokkan kembalian</td>
+                  <td>Mengingat sendiri jadwal mangkal penjual</td>
+                </tr>
+                <tr>
+                  <td><strong>Titik Kesulitan</strong></td>
+                  <td>Tidak tahu apakah penjual sedang buka atau tutup</td>
+                  <td>Gerobak sudah pindah tanpa pemberitahuan</td>
+                  <td>Tidak tahu varian rasa favorit &amp; ulasan pembeli lain</td>
+                  <td>Penjual kadang tidak memiliki kembalian pecahan besar</td>
+                  <td>Sulit mengikuti jadwal atau menu baru penjual</td>
+                </tr>
+                <tr>
+                  <td><strong>Peluang Desain</strong></td>
+                  <td>Status <strong>Buka / Tutup / Pindah</strong> langsung</td>
+                  <td><strong>Peta Penjual Live</strong> + <strong>Rute ke sini</strong></td>
+                  <td><strong>Detail Penjual</strong>, filter rasa &amp; <strong>Peringkat</strong></td>
+                  <td><strong>Catatan Penjual</strong> &amp; validasi <strong>Check-in</strong></td>
+                  <td><strong>Favorit</strong>, <strong>Jadwal Mangkal</strong> &amp; <strong>Komunitas</strong></td>
+                </tr>
+              </tbody>
+            </table>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 3. IDEATE (SIGNATURE DARK CANVAS matching koplink.vercel.app!) -->
+    <section id="ideate" class="section-canvas-dark">
+      <div class="inner">
+        <div class="reveal" style="margin-bottom: 32px;">
+          <span class="eyebrow">3. Ideate — Dokumentasi Lengkap Fase Ideate</span>
+          <h2 class="sec-h2">5 Artefak Eksplorasi &amp; Sistem Desain</h2>
+          <p class="sec-sub">
+            Pratinjau gambar langsung dari Figma · Tautan asli tersedia di bawah tiap kartu.
+          </p>
+        </div>
+
+        <!-- 01: Crazy 8's & 2 Sketsa Pilihan Kelompok -->
+        <div class="dark-glass-card reveal">
+          <div class="dark-card-head">
+            <div>
+              <span class="eyebrow" style="margin-bottom: 2px;">01 · 2 Sketsa Pilihan Kelompok (Pembeli &amp; Penjual)</span>
+              <h3>Crazy 8's &amp; Sketsa Terpilih</h3>
+            </div>
+            <a href="https://www.figma.com/design/5nM1dwyl2oBD2vjgsE1G60/Koplink?node-id=0-1" target="_blank" rel="noopener noreferrer" class="pill-tag caramel">Buka di Figma ↗</a>
+          </div>
+          <div class="dark-card-body">
+            <button type="button" class="artifact-img-btn" style="background: #FFFFFF; border-radius: 16px; padding: 10px;" data-lightbox="assets/crazy8-sketsa-terpilih.jpg" data-caption="01 · Crazy 8's & 2 Sketsa Pilihan Kelompok (Pembeli & Penjual) — Kopi Link.">
+              <img src="assets/crazy8-sketsa-terpilih.jpg" alt="Crazy 8's dan 2 Sketsa Pilihan Kelompok Pembeli dan Penjual" style="border-radius: 10px; width: 100%;" />
+            </button>
+          </div>
+          <div class="dark-card-foot">
+            Klik gambar untuk memperbesar · Sketsa terpilih untuk alur <strong>Pembeli</strong> (peta, jadwal, peringkat, ulasan) dan <strong>Penjual</strong> (status buka/tutup/pindah, lokasi, tambah menu, atur jadwal).
+          </div>
+        </div>
+
+        <!-- 02: Information Architecture & 3 Role Cards -->
+        <div class="dark-glass-card reveal">
+          <div class="dark-card-head">
+            <div>
+              <span class="eyebrow" style="margin-bottom: 2px;">02 · Struktur Navigasi 48 Layar</span>
+              <h3>Arsitektur Informasi &amp; Pembagian Peran</h3>
+            </div>
+            <span class="pill-tag caramel">Pembeli &amp; Penjual</span>
+          </div>
+          <div class="dark-card-body">
+            <div class="ia-role-grid-dark">
+              <div class="ia-role-dark">
+                <span class="pill-tag caramel">GERBANG &amp; SISTEM</span>
+                <h4>Autentikasi &amp; Dukungan</h4>
+                <ul>
+                  <li><strong>Akun:</strong> Onboarding (01), Login (02), Lupa Password (03), Daftar (04), Ganti Password (27)</li>
+                  <li><strong>Dukungan:</strong> Bantuan (22), Kontak (45), Tentang (28), Tanpa Koneksi (29), Dialog Keluar (43)</li>
+                </ul>
+              </div>
+              <div class="ia-role-dark">
+                <span class="pill-tag caramel">PERAN 1 · PEMBELI</span>
+                <h4>Beranda, Favorit, Peringkat, Profil</h4>
+                <ul>
+                  <li><strong>Eksplorasi:</strong> Pilih Area (05), Beranda (06), Peta (07), Cari &amp; Filter (08, 23)</li>
+                  <li><strong>Detail &amp; Rute:</strong> Detail Penjual/Menu (09–10), Jadwal (46), Ulasan (11–12), Rute &amp; Check-in (13, 47, 42, 26)</li>
+                  <li><strong>Personal:</strong> Favorit (14), Peringkat (15), Profil, Riwayat, Notifikasi (16–21)</li>
+                </ul>
+              </div>
+              <div class="ia-role-dark">
+                <span class="pill-tag caramel">PERAN 2 · PENJUAL</span>
+                <h4>Beranda, Kelola, Jadwal, Komunitas</h4>
+                <ul>
+                  <li><strong>Operasional:</strong> Dashboard Status (30), Catatan Pelanggan (48), Lokasi Mangkal (31), Statistik (39), Pertanyaan (41)</li>
+                  <li><strong>Katalog &amp; Jadwal:</strong> Kelola/Edit Menu (33–34), Hapus Menu (44), Jadwal (35–36)</li>
+                  <li><strong>Komunitas:</strong> Profil Toko (40), Ulasan Masuk (32), Komunitas &amp; Detail Kabar (37–38)</li>
+                </ul>
+              </div>
+            </div>
+            <button type="button" class="artifact-img-btn" style="border-radius: 14px; overflow: hidden; border: 1px solid rgba(255,255,255,0.14);" data-lightbox="assets/arsitektur-informasi-koplink.svg" data-caption="Information Architecture / Mobile — 48 Layar Aplikasi Kopi Link.">
+              <img src="assets/arsitektur-informasi-koplink.svg" alt="Diagram Information Architecture 48 Layar Kopi Link" style="width: 100%;" />
+            </button>
+          </div>
+          <div class="dark-card-foot">Klik diagram Information Architecture di atas untuk memperbesar detail tiap modul.</div>
+        </div>
+
+        <!-- 03: Live Canvas 48 Frame -->
+        <div class="dark-glass-card reveal">
+          <div class="dark-card-head">
+            <div>
+              <span class="eyebrow" style="margin-bottom: 2px;">03 · Kanvas High-Fidelity (390×844 px)</span>
+              <h3>48 Layar Modul Interaktif (Live Figma)</h3>
+            </div>
+            <a href="https://www.figma.com/design/2MlW6agivki54PGkBCuqyu/PROTOTYPE?node-id=0-1" target="_blank" rel="noopener noreferrer" class="pill-tag caramel">Buka di Figma ↗</a>
+          </div>
+          <div class="tab-group">
+            <button type="button" class="tab-btn active" data-figma-node="1-1059">Beranda Pembeli (06)</button>
+            <button type="button" class="tab-btn" data-figma-node="15-54">Detail Penjual (09)</button>
+            <button type="button" class="tab-btn" data-figma-node="1-2352">Dashboard Penjual (30)</button>
+            <button type="button" class="tab-btn" data-figma-node="1-2615">Kelola Menu (33)</button>
+            <button type="button" class="tab-btn" data-figma-node="1-3072">Komunitas (37)</button>
+            <button type="button" class="tab-btn" data-figma-node="0-1">Semua 48 Frame</button>
+          </div>
+          <iframe
+            id="live-canvas-embed"
+            class="embed-frame"
+            style="height: 460px;"
+            loading="lazy"
+            title="Kanvas 48 Layar Kopi Link di Figma"
+            src="https://embed.figma.com/design/2MlW6agivki54PGkBCuqyu/PROTOTYPE?node-id=1-1059&embed-host=share"
+            allowfullscreen
+          ></iframe>
+        </div>
+
+        <!-- 04: UI Kit V2 -->
+        <div class="dark-glass-card reveal" style="margin-bottom: 0;">
+          <div class="dark-card-head">
+            <div>
+              <span class="eyebrow" style="margin-bottom: 2px;">04 · Sistem Desain</span>
+              <h3>Kopi Link Design System (UI Kit V2)</h3>
+            </div>
+            <a href="https://www.figma.com/design/2MlW6agivki54PGkBCuqyu/PROTOTYPE?node-id=1-332" target="_blank" rel="noopener noreferrer" class="pill-tag caramel">Buka UI Kit ↗</a>
+          </div>
+          <iframe
+            class="embed-frame"
+            style="height: 480px;"
+            loading="lazy"
+            title="Kopi Link Design System UI Kit V2"
+            src="https://embed.figma.com/design/2MlW6agivki54PGkBCuqyu/PROTOTYPE?node-id=1-332&embed-host=share"
+            allowfullscreen
+          ></iframe>
+        </div>
+      </div>
+    </section>
+
+    <!-- 4. PROTOTYPE -->
+    <section id="prototype" class="section-canvas">
+      <div class="inner">
+        <div class="center-head reveal">
+          <span class="eyebrow">4. Prototype — Simulasi Interaktif</span>
+          <h2 class="sec-h2">Prototipe Interaktif Kopi Link di Figma.</h2>
+          <p class="sec-sub">
+            Coba langsung seluruh 48 layar prototipe untuk alur Pembeli dan Penjual, lengkap dengan Skenario Utama &amp; Fondasi Warna UI Kit V2.
+          </p>
+          <div class="hero-actions" style="margin-bottom: 28px;">
+            <a href="https://www.figma.com/design/2MlW6agivki54PGkBCuqyu/PROTOTYPE?node-id=1-332" target="_blank" rel="noopener noreferrer" class="btn-white">File UI Kit ↗</a>
+            <a href="https://www.figma.com/proto/2MlW6agivki54PGkBCuqyu/PROTOTYPE?node-id=1-676&starting-point-node-id=1%3A676&scaling=scale-down&content-scaling=fixed" target="_blank" rel="noopener noreferrer" class="btn-brown">Buka di Figma (Full Screen) ↗</a>
+          </div>
+        </div>
+
+        <!-- Gradient-Border Live Prototype Embed -->
+        <div class="auren-gradient-border reveal" style="margin-bottom: 24px;">
+          <div class="auren-gradient-inner" style="background: #1A110A;">
+            <iframe
+              class="embed-frame"
+              style="height: 600px;"
+              loading="lazy"
+              title="Prototipe Interaktif Kopi Link 48 Frame"
+              src="https://embed.figma.com/proto/2MlW6agivki54PGkBCuqyu/PROTOTYPE?node-id=1-676&starting-point-node-id=1%3A676&scaling=scale-down&content-scaling=fixed&embed-host=share"
+              allowfullscreen
+            ></iframe>
+          </div>
+        </div>
+
+        <!-- Skenario Utama & Keputusan Desain -->
+        <div class="auren-card reveal" style="margin-bottom: 22px;">
+          <div style="display: flex; align-items: center; justify-content: space-between; flex-wrap: wrap; gap: 12px;">
+            <div>
+              <span class="eyebrow" style="margin-bottom: 2px;">Skenario Utama &amp; Keputusan Desain</span>
+              <h3 style="font-size: 20px; font-weight: 800; color: var(--brown-900);">4 Langkah Alur Inti Pembeli &amp; Penjual</h3>
+            </div>
+            <div class="step-tabs">
+              <button type="button" class="step-btn active" data-step="1">01 · Cari &amp; Filter</button>
+              <button type="button" class="step-btn" data-step="2">02 · Detail &amp; Catatan</button>
+              <button type="button" class="step-btn" data-step="3">03 · Rute &amp; Check-in</button>
+              <button type="button" class="step-btn" data-step="4">04 · Mode Penjual</button>
+            </div>
+          </div>
+
+          <div class="step-panel" data-step-panel="1">
+            <div class="step-card-box">
+              <h4>01 · Pilih Area, Peta Live &amp; Filter Rasa (05–08, 23)</h4>
+              <p>Pembeli memilih Area Kota Madiun lalu melihat peta titik penjual aktif beserta jarak (500 m–777 m), rating bintang, status Buka/Tutup, dan chip filter rasa (manis, pahit, creamy, segar).</p>
+            </div>
+            <div class="step-card-box" style="background: var(--green-soft); border-color: #C8E2CB;">
+              <h4>Alasan Keputusan Desain</h4>
+              <p>Menampilkan peta mini &amp; status Buka/Tutup langsung di layar pertama memangkas waktu pencarian tanpa harus membuka profil satu per satu.</p>
+            </div>
+          </div>
+
+          <div class="step-panel" data-step-panel="2" style="display: none;">
+            <div class="step-card-box">
+              <h4>02 · Detail Penjual, Catatan Penting &amp; Menu (09–11, 46)</h4>
+              <p>Di profil <em>More Coffee</em>, pembeli melihat lokasi mangkal (Depan Gacoan), kotak kuning <strong>Catatan Penjual</strong> (mis. tidak ada kembalian untuk uang 100rb), daftar menu lengkap harga, jadwal, dan ulasan.</p>
+            </div>
+            <div class="step-card-box" style="background: var(--green-soft); border-color: #C8E2CB;">
+              <h4>Alasan Keputusan Desain</h4>
+              <p>Menempatkan Catatan Penjual beraksen karamel tepat di atas tombol aksi mencegah miskomunikasi di lapangan soal uang kembalian atau stok.</p>
+            </div>
+          </div>
+
+          <div class="step-panel" data-step-panel="3" style="display: none;">
+            <div class="step-card-box">
+              <h4>03 · Rute, Konfirmasi Lokasi &amp; Check-in (13, 47, 42, 26)</h4>
+              <p>Pembeli mengetuk <strong>Rute ke sini</strong> lalu mengonfirmasi keberadaan penjual melalui dialog <strong>Check-in</strong> hingga tampil layar <em>Check-in Berhasil</em>.</p>
+            </div>
+            <div class="step-card-box" style="background: var(--green-soft); border-color: #C8E2CB;">
+              <h4>Alasan Keputusan Desain</h4>
+              <p>Validasi lokasi berbasis check-in menjaga keakuratan titik mangkal bagi pembeli lain sekaligus memberi statistik kunjungan harian bagi penjual.</p>
+            </div>
+          </div>
+
+          <div class="step-panel" data-step-panel="4" style="display: none;">
+            <div class="step-card-box">
+              <h4>04 · Kendali Penjual, Menu &amp; Komunitas (30–41, 44, 48)</h4>
+              <p>Penjual mengganti status <strong>Buka / Tutup / Pindah</strong> dari satu kartu di beranda, memilih preset titik mangkal, mengelola menu (dengan dialog hapus <code>44</code>), dan berbagi kabar di <strong>Komunitas</strong>.</p>
+            </div>
+            <div class="step-card-box" style="background: var(--green-soft); border-color: #C8E2CB;">
+              <h4>Alasan Keputusan Desain</h4>
+              <p>Tombol status besar (≥44 px) dan preset lokasi memudahkan pedagang memperbarui status dengan satu tangan saat melayani di pinggir jalan.</p>
+            </div>
+          </div>
+        </div>
+
+        <!-- Fondasi Warna & Tipografi Strip -->
+        <div class="bento-12 reveal">
+          <div class="span-7 auren-card">
+            <span class="eyebrow">Fondasi Warna · UI Kit V2</span>
+            <h3 style="font-size: 19px; font-weight: 800; color: var(--brown-900);">Palet Resmi Kopi Link</h3>
+            <div class="swatch-grid">
+              <div class="swatch-card"><div class="swatch-bar" style="background:#3A2316;"></div><strong>Espresso 800</strong><span>#3A2316</span></div>
+              <div class="swatch-card"><div class="swatch-bar" style="background:#6F452B;"></div><strong>Primary 600</strong><span>#6F452B</span></div>
+              <div class="swatch-card"><div class="swatch-bar" style="background:#8A5A3B;"></div><strong>Primary 500</strong><span>#8A5A3B</span></div>
+              <div class="swatch-card"><div class="swatch-bar" style="background:#E6A520;"></div><strong>Caramel 500</strong><span>#E6A520</span></div>
+              <div class="swatch-card"><div class="swatch-bar" style="background:#1B7F45;"></div><strong>Success Buka</strong><span>#1B7F45</span></div>
+              <div class="swatch-card"><div class="swatch-bar" style="background:#D6362A;"></div><strong>Danger Tutup</strong><span>#D6362A</span></div>
+              <div class="swatch-card"><div class="swatch-bar" style="background:#F6EEE7;"></div><strong>Cream Tint</strong><span>#F6EEE7</span></div>
+              <div class="swatch-card"><div class="swatch-bar" style="background:#F8F5F2;"></div><strong>Neutral Bg</strong><span>#F8F5F2</span></div>
+            </div>
+          </div>
+          <div class="span-5 auren-card" style="display: flex; flex-direction: column; justify-content: space-between; gap: 14px;">
+            <div>
+              <span class="eyebrow">Tipografi &amp; Logo Resmi</span>
+              <h3 style="font-size: 19px; font-weight: 800; color: var(--brown-900); margin-bottom: 12px;">Plus Jakarta Sans · Poppins · Inter</h3>
+              <div class="inset-box" style="display: flex; flex-direction: column; gap: 8px;">
+                <div><strong style="font-size: 20px; color: var(--brown-900);">Heading 1 — 32 Bold</strong></div>
+                <div><strong style="font-size: 16px; color: var(--brown-800);">Heading 2 — 24 Bold</strong></div>
+                <div style="font-size: 13.5px; color: var(--muted);">Body 16 — deskripsi menu &amp; ulasan · Kontras ≥ 4,5:1 · Target sentuh ≥ 44 px</div>
+              </div>
+            </div>
+            <div style="display: flex; align-items: center; gap: 14px; background: var(--cream-200); padding: 12px 16px; border-radius: 16px; border: 1px solid var(--border);">
+              <img src="assets/kopling-logo.png" alt="Logo Resmi KopLing" style="height: 46px; width: auto;" />
+              <div style="font-size: 12.5px; color: var(--muted);"><strong style="color: var(--brown-900); display: block;">Logo Resmi KopLing</strong>Kopi Keliling · Kota Madiun</div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 5. TEST & ITERASI -->
+    <section id="test" class="section-canvas">
+      <div class="inner">
+        <div class="center-head reveal">
+          <span class="eyebrow">5. Test &amp; Iterasi</span>
+          <h2 class="sec-h2">Validasi Alur &amp; Penyempurnaan Desain</h2>
+          <p class="sec-sub">
+            Penelusuran seluruh state prototipe (onboarding, validasi error form, tanpa koneksi, dialog check-in, dialog hapus menu, hingga catatan &amp; lokasi mangkal penjual) agar setiap alur bebas jalan buntu.
+          </p>
+        </div>
+
+        <div class="stat-4 reveal">
+          <div class="auren-card stat-card"><div class="stat-num">48</div><div class="stat-lbl">Frame High-Fidelity Lengkap</div></div>
+          <div class="auren-card stat-card"><div class="stat-num">6</div><div class="stat-lbl">Modul Alur Terintegrasi</div></div>
+          <div class="auren-card stat-card"><div class="stat-num">2</div><div class="stat-lbl">Peran (Pembeli &amp; Penjual)</div></div>
+          <div class="auren-card stat-card"><div class="stat-num">V2</div><div class="stat-lbl">UI Kit &amp; Design System</div></div>
+        </div>
+
+        <div class="auren-card no-pad reveal">
+          <div class="table-scroll">
+            <table class="clean-table">
+              <thead>
+                <tr>
+                  <th>Aspek / Temuan Pengujian</th>
+                  <th>Sebelum Revisi</th>
+                  <th>Sesudah Revisi</th>
+                  <th>Status</th>
+                </tr>
+              </thead>
+              <tbody>
+                <tr>
+                  <td><strong>Validasi Form &amp; Tanpa Koneksi</strong></td>
+                  <td>Form login dan kondisi jaringan lemah belum memiliki pesan error maupun layar fallback.</td>
+                  <td>Dilengkapi error format email di UI Kit, <code>29-tanpa-koneksi</code>, <code>22-bantuan</code>, &amp; <code>45-kontak</code>.</td>
+                  <td><span class="pill-tag green">Sudah Direvisi</span></td>
+                </tr>
+                <tr>
+                  <td><strong>Konfirmasi Lokasi &amp; Check-in</strong></td>
+                  <td>Pembeli belum memiliki konfirmasi eksplisit saat memastikan penjual masih di lokasi.</td>
+                  <td>Ditambahkan alur lengkap <code>13-rute-checkin</code>, <code>47-konfirmasi-lokasi</code>, <code>42-dialog-checkin</code>, &amp; <code>26-checkin-berhasil</code>.</td>
+                  <td><span class="pill-tag green">Sudah Direvisi</span></td>
+                </tr>
+                <tr>
+                  <td><strong>Proteksi Hapus Menu &amp; Keluar</strong></td>
+                  <td>Aksi destruktif hapus menu atau keluar akun berisiko tertekan tanpa sengaja.</td>
+                  <td>Ditambahkan modal konfirmasi khusus <code>44-dialog-hapus-menu</code> dan <code>43-dialog-keluar</code>.</td>
+                  <td><span class="pill-tag green">Sudah Direvisi</span></td>
+                </tr>
+                <tr>
+                  <td><strong>Catatan Pelanggan &amp; Jadwal</strong></td>
+                  <td>Info kembalian &amp; jam mangkal harian penjual belum tampil menonjol di profil.</td>
+                  <td>Ditambahkan layar <code>48-dashboard-catatan</code>, kartu catatan di <code>09-detail-penjual</code>, &amp; <code>46-jadwal-penjual</code>.</td>
+                  <td><span class="pill-tag green">Sudah Direvisi</span></td>
+                </tr>
+              </tbody>
+            </table>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 6. REFLEKSI & CREATOR PROFILE -->
+    <section id="refleksi" class="section-canvas">
+      <div class="inner">
+        <div class="center-head reveal">
+          <span class="eyebrow">6. Refleksi &amp; Hasil Akhir</span>
+          <h2 class="sec-h2">Ringkasan Hasil &amp; Pembelajaran Utama</h2>
+        </div>
+
+        <div class="grid-3 reveal" style="margin-bottom: 24px;">
+          <div class="auren-card">
+            <span class="eyebrow">01 · Ringkasan Hasil</span>
+            <h3 style="font-size: 17px; font-weight: 800; color: var(--brown-900); margin-bottom: 8px;">48 Layar &amp; UI Kit V2</h3>
+            <p style="font-size: 13.5px; color: var(--muted);">Seluruh alur Pembeli dan Penjual kopi keliling terwujud konsisten berpalet espresso–karamel dengan target sentuh ≥ 44 px dan kontras ≥ 4,5:1.</p>
+          </div>
+          <div class="auren-card">
+            <span class="eyebrow">02 · Pembelajaran</span>
+            <h3 style="font-size: 17px; font-weight: 800; color: var(--brown-900); margin-bottom: 8px;">Desain Mengikuti Konteks Lapangan</h3>
+            <p style="font-size: 13.5px; color: var(--muted);">Pedagang keliling membutuhkan kontrol satu tangan, warna status Buka/Tutup yang kontras, serta preset titik mangkal agar mudah digunakan saat bekerja.</p>
+          </div>
+          <div class="auren-card">
+            <span class="eyebrow">03 · Pengembangan Lanjutan</span>
+            <h3 style="font-size: 17px; font-weight: 800; color: var(--brown-900); margin-bottom: 8px;">Pre-Order &amp; Pembayaran QRIS</h3>
+            <p style="font-size: 13.5px; color: var(--muted);">Selain penambahan Catatan Penjual &amp; Dialog Konfirmasi, tahap selanjutnya dapat mengintegrasikan fitur pre-order kopi dan pembayaran QRIS langsung.</p>
+          </div>
+        </div>
+
+        <!-- Centered Creator Profile Card -->
+        <div class="auren-card creator-big reveal">
+          <div class="creator-big-photo">
+            <img src="assets/creator-photo.jpg" alt="Sandya Yudha" />
+          </div>
+          <div>
+            <span class="pill-tag dark" style="margin-bottom: 8px;">Creator Profile</span>
+            <h3 style="font-size: 26px; font-weight: 800; color: var(--brown-900);">Sandya Yudha</h3>
+            <p style="font-size: 14.5px; color: var(--muted); margin-top: 4px;">
+              NIM <strong>254311057</strong> · Kelas <strong>TRPL 3B</strong> · Teknologi Rekayasa Perangkat Lunak · Politeknik Negeri Madiun
+            </p>
+          </div>
+          <div style="display: flex; flex-wrap: wrap; justify-content: center; gap: 10px; margin-top: 4px;">
+            <a href="https://www.figma.com/proto/2MlW6agivki54PGkBCuqyu/PROTOTYPE?node-id=1-676&starting-point-node-id=1%3A676&scaling=scale-down&content-scaling=fixed" target="_blank" rel="noopener noreferrer" class="btn-brown">▶ Coba Prototype Live</a>
+            <a href="https://www.figma.com/design/2MlW6agivki54PGkBCuqyu/PROTOTYPE?node-id=0-1" target="_blank" rel="noopener noreferrer" class="btn-white">✦ Figma Pribadi (48 Frame)</a>
+            <a href="https://www.figma.com/design/5nM1dwyl2oBD2vjgsE1G60/Koplink?node-id=0-1" target="_blank" rel="noopener noreferrer" class="btn-white">❖ Figma Kelompok Kopi Link</a>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- FOOTER CANVAS WITH OVERSIZED WORDMARK -->
+    <footer class="section-canvas footer-canvas">
+      <div class="inner">
+        <div class="footer-top">
+          <div style="display: flex; align-items: center; gap: 12px;">
+            <img src="assets/kopling-logo.png" alt="KopLing" style="height: 44px; width: auto;" />
+            <div>
+              <strong style="font-size: 17px; color: var(--brown-900); display: block;">Kopi Link (KopLing)</strong>
+              <span style="font-size: 13px; color: var(--muted);">TRPL 3B · Politeknik Negeri Madiun</span>
+            </div>
+          </div>
+          <div style="display: flex; flex-wrap: wrap; gap: 10px;">
+            <a href="https://www.figma.com/design/2MlW6agivki54PGkBCuqyu/PROTOTYPE?node-id=1-332" target="_blank" rel="noopener noreferrer" class="btn-white" style="padding: 10px 18px; font-size: 13px;">Buka UI Kit ↗</a>
+            <a href="https://www.figma.com/proto/2MlW6agivki54PGkBCuqyu/PROTOTYPE?node-id=1-676&starting-point-node-id=1%3A676&scaling=scale-down&content-scaling=fixed" target="_blank" rel="noopener noreferrer" class="auren-pill-btn">Buka Prototype Figma ↗</a>
+          </div>
+        </div>
+        <div class="footer-meta">
+          <span>Designed by <strong>Sandya Yudha</strong> (254311057) · Dosen Pengampu: Rahmania Kumalasari, S.Kom., M.Kom.</span>
+          <span>Palette: Kopi Link UI Kit V2 &nbsp;·&nbsp; Font: Plus Jakarta Sans</span>
+        </div>
+      </div>
+      <div class="footer-wordmark-wrap" aria-hidden="true">
+        <div class="footer-wordmark">Kopi Link</div>
+      </div>
+    </footer>
+
+  </main>
+
+  <!-- LIGHTBOX MODAL -->
+  <div class="lightbox" id="lightbox" role="dialog" aria-modal="true" aria-label="Pratinjau gambar diperbesar" hidden>
+    <div class="lightbox-box">
+      <div class="lightbox-stage"><img id="lightbox-img" src="" alt="" /></div>
+      <div class="lightbox-footer">
+        <span class="lightbox-caption" id="lightbox-caption"></span>
+        <div class="lb-controls">
+          <button type="button" class="lb-btn" id="lb-zoom-out" aria-label="Perkecil">−</button>
+          <span id="lb-zoom-pct" style="font-size:13px;font-weight:700;min-width:44px;text-align:center;">100%</span>
+          <button type="button" class="lb-btn" id="lb-zoom-in" aria-label="Perbesar">+</button>
+          <button type="button" class="lb-btn" id="lb-zoom-reset">Reset</button>
+          <button type="button" class="lb-btn" id="lb-close" aria-label="Tutup">✕</button>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>

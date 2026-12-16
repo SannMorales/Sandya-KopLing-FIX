@@ -1,0 +1,145 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1600 920" width="1600" height="920">
+<defs><style>text{font-family:"Poppins","Inter","Segoe UI",sans-serif;}</style></defs>
+<rect width="1600" height="920" fill="#180E09"/>
+<text x="46" y="44" font-size="12" font-weight="700" letter-spacing="1.2" fill="#D4B598">INFORMATION ARCHITECTURE / MOBILE</text>
+<text x="1554" y="44" text-anchor="end" font-size="12" font-weight="600" fill="#9A8F86">48 LAYAR · 2 PERAN (PEMBELI &amp; PENJUAL)</text>
+<text x="46" y="82" font-size="30" font-weight="800" fill="#FFF6E0">Kopi Link (KopLing) — Hierarki Aplikasi</text>
+<rect x="620.0" y="114" width="360" height="44" rx="8" fill="#2A1910" stroke="#B88B64" stroke-width="1.5"/>
+<text x="800.0" y="141" text-anchor="middle" font-size="14" font-weight="700" fill="#FFF6E0">Aplikasi Kopi Link · Pencari Kopi Keliling</text>
+<line x1="800.0" y1="158" x2="800.0" y2="184" stroke="#6F452B" stroke-width="1.5"/>
+<line x1="164.0" y1="184" x2="1434.0" y2="184" stroke="#6F452B" stroke-width="1.5"/>
+<line x1="164.0" y1="184" x2="164.0" y2="212" stroke="#6F452B" stroke-width="1.5"/>
+<rect x="46" y="212" width="236" height="42" rx="7" fill="#3A2316" stroke="#E6A520" stroke-width="1.4"/>
+<text x="164.0" y="238" text-anchor="middle" font-size="13" font-weight="700" fill="#FFF6E0">01–04 &amp; Sistem</text>
+<line x1="164.0" y1="254" x2="164.0" y2="274" stroke="#6F452B" stroke-width="1.3"/>
+<rect x="46" y="274" width="236" height="230" rx="8" fill="#22130C" stroke="#543320" stroke-width="1.2"/>
+<text x="164.0" y="296" text-anchor="middle" font-size="12" font-weight="700" fill="#F9D480">Autentikasi</text>
+<rect x="56" y="308" width="216" height="38" rx="6" fill="#2E1B11" stroke="#8A5A3B" stroke-width="1"/>
+<text x="164.0" y="331" text-anchor="middle" font-size="11.5" font-weight="500" fill="#F6EEE7">01 Onboarding</text>
+<rect x="56" y="354" width="216" height="38" rx="6" fill="#2E1B11" stroke="#8A5A3B" stroke-width="1"/>
+<text x="164.0" y="377" text-anchor="middle" font-size="11.5" font-weight="500" fill="#F6EEE7">02 Login &amp; Error Form</text>
+<rect x="56" y="400" width="216" height="38" rx="6" fill="#2E1B11" stroke="#8A5A3B" stroke-width="1"/>
+<text x="164.0" y="423" text-anchor="middle" font-size="11.5" font-weight="500" fill="#F6EEE7">03 Lupa Password</text>
+<rect x="56" y="446" width="216" height="38" rx="6" fill="#2E1B11" stroke="#8A5A3B" stroke-width="1"/>
+<text x="164.0" y="469" text-anchor="middle" font-size="11.5" font-weight="500" fill="#F6EEE7">04 Daftar Akun</text>
+<line x1="164.0" y1="504" x2="164.0" y2="520" stroke="#543320" stroke-width="1.2"/>
+<rect x="46" y="520" width="236" height="230" rx="8" fill="#22130C" stroke="#543320" stroke-width="1.2"/>
+<text x="164.0" y="542" text-anchor="middle" font-size="12" font-weight="700" fill="#F9D480">Dukungan Sistem</text>
+<rect x="56" y="554" width="216" height="38" rx="6" fill="#2E1B11" stroke="#8A5A3B" stroke-width="1"/>
+<text x="164.0" y="577" text-anchor="middle" font-size="11.5" font-weight="500" fill="#F6EEE7">22 Bantuan &amp; 45 Kontak</text>
+<rect x="56" y="600" width="216" height="38" rx="6" fill="#2E1B11" stroke="#8A5A3B" stroke-width="1"/>
+<text x="164.0" y="623" text-anchor="middle" font-size="11.5" font-weight="500" fill="#F6EEE7">27 Ganti Password</text>
+<rect x="56" y="646" width="216" height="38" rx="6" fill="#2E1B11" stroke="#8A5A3B" stroke-width="1"/>
+<text x="164.0" y="669" text-anchor="middle" font-size="11.5" font-weight="500" fill="#F6EEE7">28 Tentang Kopi Link</text>
+<rect x="56" y="692" width="216" height="38" rx="6" fill="#2E1B11" stroke="#8A5A3B" stroke-width="1"/>
+<text x="164.0" y="715" text-anchor="middle" font-size="11.5" font-weight="500" fill="#F6EEE7">29 Tanpa Koneksi</text>
+<line x1="418.0" y1="184" x2="418.0" y2="212" stroke="#6F452B" stroke-width="1.5"/>
+<rect x="300" y="212" width="236" height="42" rx="7" fill="#3A2316" stroke="#E6A520" stroke-width="1.4"/>
+<text x="418.0" y="238" text-anchor="middle" font-size="13" font-weight="700" fill="#FFF6E0">Eksplorasi Pembeli</text>
+<line x1="418.0" y1="254" x2="418.0" y2="274" stroke="#6F452B" stroke-width="1.3"/>
+<rect x="300" y="274" width="236" height="230" rx="8" fill="#22130C" stroke="#543320" stroke-width="1.2"/>
+<text x="418.0" y="296" text-anchor="middle" font-size="12" font-weight="700" fill="#F9D480">Pencarian &amp; Area</text>
+<rect x="310" y="308" width="216" height="38" rx="6" fill="#2E1B11" stroke="#8A5A3B" stroke-width="1"/>
+<text x="418.0" y="331" text-anchor="middle" font-size="11.5" font-weight="500" fill="#F6EEE7">05 Pilih Area Madiun</text>
+<rect x="310" y="354" width="216" height="38" rx="6" fill="#2E1B11" stroke="#8A5A3B" stroke-width="1"/>
+<text x="418.0" y="377" text-anchor="middle" font-size="11.5" font-weight="500" fill="#F6EEE7">06 Beranda Pembeli</text>
+<rect x="310" y="400" width="216" height="38" rx="6" fill="#2E1B11" stroke="#8A5A3B" stroke-width="1"/>
+<text x="418.0" y="423" text-anchor="middle" font-size="11.5" font-weight="500" fill="#F6EEE7">07 Peta Penjual Live</text>
+<rect x="310" y="446" width="216" height="38" rx="6" fill="#2E1B11" stroke="#8A5A3B" stroke-width="1"/>
+<text x="418.0" y="469" text-anchor="middle" font-size="11.5" font-weight="500" fill="#F6EEE7">08 Cari &amp; 23 Filter</text>
+<line x1="418.0" y1="504" x2="418.0" y2="520" stroke="#543320" stroke-width="1.2"/>
+<rect x="300" y="520" width="236" height="134" rx="8" fill="#22130C" stroke="#543320" stroke-width="1.2"/>
+<text x="418.0" y="542" text-anchor="middle" font-size="12" font-weight="700" fill="#F9D480">Favorit &amp; Peringkat</text>
+<rect x="310" y="554" width="216" height="38" rx="6" fill="#2E1B11" stroke="#8A5A3B" stroke-width="1"/>
+<text x="418.0" y="577" text-anchor="middle" font-size="11.5" font-weight="500" fill="#F6EEE7">14 Penjual Favorit</text>
+<rect x="310" y="600" width="216" height="38" rx="6" fill="#2E1B11" stroke="#8A5A3B" stroke-width="1"/>
+<text x="418.0" y="623" text-anchor="middle" font-size="11.5" font-weight="500" fill="#F6EEE7">15 Peringkat Kopi #1</text>
+<line x1="672.0" y1="184" x2="672.0" y2="212" stroke="#6F452B" stroke-width="1.5"/>
+<rect x="554" y="212" width="236" height="42" rx="7" fill="#3A2316" stroke="#E6A520" stroke-width="1.4"/>
+<text x="672.0" y="238" text-anchor="middle" font-size="13" font-weight="700" fill="#FFF6E0">Detail &amp; Check-in</text>
+<line x1="672.0" y1="254" x2="672.0" y2="274" stroke="#6F452B" stroke-width="1.3"/>
+<rect x="554" y="274" width="236" height="230" rx="8" fill="#22130C" stroke="#543320" stroke-width="1.2"/>
+<text x="672.0" y="296" text-anchor="middle" font-size="12" font-weight="700" fill="#F9D480">Profil Penjual</text>
+<rect x="564" y="308" width="216" height="38" rx="6" fill="#2E1B11" stroke="#8A5A3B" stroke-width="1"/>
+<text x="672.0" y="331" text-anchor="middle" font-size="11.5" font-weight="500" fill="#F6EEE7">09 Detail Penjual</text>
+<rect x="564" y="354" width="216" height="38" rx="6" fill="#2E1B11" stroke="#8A5A3B" stroke-width="1"/>
+<text x="672.0" y="377" text-anchor="middle" font-size="11.5" font-weight="500" fill="#F6EEE7">10 Detail Menu</text>
+<rect x="564" y="400" width="216" height="38" rx="6" fill="#2E1B11" stroke="#8A5A3B" stroke-width="1"/>
+<text x="672.0" y="423" text-anchor="middle" font-size="11.5" font-weight="500" fill="#F6EEE7">46 Jadwal Penjual</text>
+<rect x="564" y="446" width="216" height="38" rx="6" fill="#2E1B11" stroke="#8A5A3B" stroke-width="1"/>
+<text x="672.0" y="469" text-anchor="middle" font-size="11.5" font-weight="500" fill="#F6EEE7">24 Bagikan &amp; 25 Lapor</text>
+<line x1="672.0" y1="504" x2="672.0" y2="520" stroke="#543320" stroke-width="1.2"/>
+<rect x="554" y="520" width="236" height="230" rx="8" fill="#22130C" stroke="#543320" stroke-width="1.2"/>
+<text x="672.0" y="542" text-anchor="middle" font-size="12" font-weight="700" fill="#F9D480">Rute &amp; Validasi</text>
+<rect x="564" y="554" width="216" height="38" rx="6" fill="#2E1B11" stroke="#8A5A3B" stroke-width="1"/>
+<text x="672.0" y="577" text-anchor="middle" font-size="11.5" font-weight="500" fill="#F6EEE7">13 Rute Check-in</text>
+<rect x="564" y="600" width="216" height="38" rx="6" fill="#2E1B11" stroke="#8A5A3B" stroke-width="1"/>
+<text x="672.0" y="623" text-anchor="middle" font-size="11.5" font-weight="500" fill="#F6EEE7">47 Konfirmasi Lokasi</text>
+<rect x="564" y="646" width="216" height="38" rx="6" fill="#2E1B11" stroke="#8A5A3B" stroke-width="1"/>
+<text x="672.0" y="669" text-anchor="middle" font-size="11.5" font-weight="500" fill="#F6EEE7">42 Dialog Check-in</text>
+<rect x="564" y="692" width="216" height="38" rx="6" fill="#2E1B11" stroke="#8A5A3B" stroke-width="1"/>
+<text x="672.0" y="715" text-anchor="middle" font-size="11.5" font-weight="500" fill="#F6EEE7">26 Check-in Berhasil</text>
+<line x1="926.0" y1="184" x2="926.0" y2="212" stroke="#6F452B" stroke-width="1.5"/>
+<rect x="808" y="212" width="236" height="42" rx="7" fill="#3A2316" stroke="#E6A520" stroke-width="1.4"/>
+<text x="926.0" y="238" text-anchor="middle" font-size="13" font-weight="700" fill="#FFF6E0">Ulasan &amp; Profil</text>
+<line x1="926.0" y1="254" x2="926.0" y2="274" stroke="#6F452B" stroke-width="1.3"/>
+<rect x="808" y="274" width="236" height="182" rx="8" fill="#22130C" stroke="#543320" stroke-width="1.2"/>
+<text x="926.0" y="296" text-anchor="middle" font-size="12" font-weight="700" fill="#F9D480">Ulasan Pembeli</text>
+<rect x="818" y="308" width="216" height="38" rx="6" fill="#2E1B11" stroke="#8A5A3B" stroke-width="1"/>
+<text x="926.0" y="331" text-anchor="middle" font-size="11.5" font-weight="500" fill="#F6EEE7">11 Semua Ulasan</text>
+<rect x="818" y="354" width="216" height="38" rx="6" fill="#2E1B11" stroke="#8A5A3B" stroke-width="1"/>
+<text x="926.0" y="377" text-anchor="middle" font-size="11.5" font-weight="500" fill="#F6EEE7">12 Tulis Ulasan</text>
+<rect x="818" y="400" width="216" height="38" rx="6" fill="#2E1B11" stroke="#8A5A3B" stroke-width="1"/>
+<text x="926.0" y="423" text-anchor="middle" font-size="11.5" font-weight="500" fill="#F6EEE7">19 Ulasan Saya</text>
+<line x1="926.0" y1="456" x2="926.0" y2="472" stroke="#543320" stroke-width="1.2"/>
+<rect x="808" y="472" width="236" height="182" rx="8" fill="#22130C" stroke="#543320" stroke-width="1.2"/>
+<text x="926.0" y="494" text-anchor="middle" font-size="12" font-weight="700" fill="#F9D480">Akun Pembeli</text>
+<rect x="818" y="506" width="216" height="38" rx="6" fill="#2E1B11" stroke="#8A5A3B" stroke-width="1"/>
+<text x="926.0" y="529" text-anchor="middle" font-size="11.5" font-weight="500" fill="#F6EEE7">16 Profil &amp; 17 Edit</text>
+<rect x="818" y="552" width="216" height="38" rx="6" fill="#2E1B11" stroke="#8A5A3B" stroke-width="1"/>
+<text x="926.0" y="575" text-anchor="middle" font-size="11.5" font-weight="500" fill="#F6EEE7">18 Riwayat Check-in</text>
+<rect x="818" y="598" width="216" height="38" rx="6" fill="#2E1B11" stroke="#8A5A3B" stroke-width="1"/>
+<text x="926.0" y="621" text-anchor="middle" font-size="11.5" font-weight="500" fill="#F6EEE7">20–21 Notifikasi &amp; 43 Keluar</text>
+<line x1="1180.0" y1="184" x2="1180.0" y2="212" stroke="#6F452B" stroke-width="1.5"/>
+<rect x="1062" y="212" width="236" height="42" rx="7" fill="#3A2316" stroke="#E6A520" stroke-width="1.4"/>
+<text x="1180.0" y="238" text-anchor="middle" font-size="13" font-weight="700" fill="#FFF6E0">Operasional Penjual</text>
+<line x1="1180.0" y1="254" x2="1180.0" y2="274" stroke="#6F452B" stroke-width="1.3"/>
+<rect x="1062" y="274" width="236" height="230" rx="8" fill="#22130C" stroke="#543320" stroke-width="1.2"/>
+<text x="1180.0" y="296" text-anchor="middle" font-size="12" font-weight="700" fill="#F9D480">Status &amp; Lokasi</text>
+<rect x="1072" y="308" width="216" height="38" rx="6" fill="#2E1B11" stroke="#8A5A3B" stroke-width="1"/>
+<text x="1180.0" y="331" text-anchor="middle" font-size="11.5" font-weight="500" fill="#F6EEE7">30 Dashboard Penjual</text>
+<rect x="1072" y="354" width="216" height="38" rx="6" fill="#2E1B11" stroke="#8A5A3B" stroke-width="1"/>
+<text x="1180.0" y="377" text-anchor="middle" font-size="11.5" font-weight="500" fill="#F6EEE7">48 Catatan Pelanggan</text>
+<rect x="1072" y="400" width="216" height="38" rx="6" fill="#2E1B11" stroke="#8A5A3B" stroke-width="1"/>
+<text x="1180.0" y="423" text-anchor="middle" font-size="11.5" font-weight="500" fill="#F6EEE7">31 Lokasi Mangkal</text>
+<rect x="1072" y="446" width="216" height="38" rx="6" fill="#2E1B11" stroke="#8A5A3B" stroke-width="1"/>
+<text x="1180.0" y="469" text-anchor="middle" font-size="11.5" font-weight="500" fill="#F6EEE7">39 Statistik &amp; 41 Tanya</text>
+<line x1="1180.0" y1="504" x2="1180.0" y2="520" stroke="#543320" stroke-width="1.2"/>
+<rect x="1062" y="520" width="236" height="182" rx="8" fill="#22130C" stroke="#543320" stroke-width="1.2"/>
+<text x="1180.0" y="542" text-anchor="middle" font-size="12" font-weight="700" fill="#F9D480">Menu &amp; Jadwal</text>
+<rect x="1072" y="554" width="216" height="38" rx="6" fill="#2E1B11" stroke="#8A5A3B" stroke-width="1"/>
+<text x="1180.0" y="577" text-anchor="middle" font-size="11.5" font-weight="500" fill="#F6EEE7">33 Kelola &amp; 34 Edit Menu</text>
+<rect x="1072" y="600" width="216" height="38" rx="6" fill="#2E1B11" stroke="#8A5A3B" stroke-width="1"/>
+<text x="1180.0" y="623" text-anchor="middle" font-size="11.5" font-weight="500" fill="#F6EEE7">44 Dialog Hapus Menu</text>
+<rect x="1072" y="646" width="216" height="38" rx="6" fill="#2E1B11" stroke="#8A5A3B" stroke-width="1"/>
+<text x="1180.0" y="669" text-anchor="middle" font-size="11.5" font-weight="500" fill="#F6EEE7">35–36 Jadwal Mangkal</text>
+<line x1="1434.0" y1="184" x2="1434.0" y2="212" stroke="#6F452B" stroke-width="1.5"/>
+<rect x="1316" y="212" width="236" height="42" rx="7" fill="#3A2316" stroke="#E6A520" stroke-width="1.4"/>
+<text x="1434.0" y="238" text-anchor="middle" font-size="13" font-weight="700" fill="#FFF6E0">Toko &amp; Komunitas</text>
+<line x1="1434.0" y1="254" x2="1434.0" y2="274" stroke="#6F452B" stroke-width="1.3"/>
+<rect x="1316" y="274" width="236" height="134" rx="8" fill="#22130C" stroke="#543320" stroke-width="1.2"/>
+<text x="1434.0" y="296" text-anchor="middle" font-size="12" font-weight="700" fill="#F9D480">Reputasi Toko</text>
+<rect x="1326" y="308" width="216" height="38" rx="6" fill="#2E1B11" stroke="#8A5A3B" stroke-width="1"/>
+<text x="1434.0" y="331" text-anchor="middle" font-size="11.5" font-weight="500" fill="#F6EEE7">40 Profil Toko</text>
+<rect x="1326" y="354" width="216" height="38" rx="6" fill="#2E1B11" stroke="#8A5A3B" stroke-width="1"/>
+<text x="1434.0" y="377" text-anchor="middle" font-size="11.5" font-weight="500" fill="#F6EEE7">32 Ulasan Masuk</text>
+<line x1="1434.0" y1="408" x2="1434.0" y2="424" stroke="#543320" stroke-width="1.2"/>
+<rect x="1316" y="424" width="236" height="134" rx="8" fill="#22130C" stroke="#543320" stroke-width="1.2"/>
+<text x="1434.0" y="446" text-anchor="middle" font-size="12" font-weight="700" fill="#F9D480">Komunitas Penjual</text>
+<rect x="1326" y="458" width="216" height="38" rx="6" fill="#2E1B11" stroke="#8A5A3B" stroke-width="1"/>
+<text x="1434.0" y="481" text-anchor="middle" font-size="11.5" font-weight="500" fill="#F6EEE7">37 Feed Komunitas</text>
+<rect x="1326" y="504" width="216" height="38" rx="6" fill="#2E1B11" stroke="#8A5A3B" stroke-width="1"/>
+<text x="1434.0" y="527" text-anchor="middle" font-size="11.5" font-weight="500" fill="#F6EEE7">38 Detail Kabar Mangkal</text>
+<line x1="46" y1="848" x2="1554" y2="848" stroke="#3A2316" stroke-width="1.5"/>
+<text x="46" y="882" font-size="12" fill="#D4B598">Disusun berdasarkan 48 layar prototipe Kopi Link (Sandya Yudha · 254311057) — mencakup alur Pembeli (Peta, Filter, Detail, Rute Check-in, Ulasan) &amp; Penjual (Status, Lokasi Mangkal, Menu, Jadwal, Komunitas).</text>
+</svg>
